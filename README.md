@@ -31,3 +31,6 @@ This project is the first one I developed in the field of software development.
 It represents my initial challenge working with Full Stack technologies (Java and React),
 and it was a great opportunity for me to learn and experiment with technologies such as JWT,
 integrating external APIs (Google API), and building cloud-based solutions.
+
+## Important Notice
+Please note that this project cannot be fully cloned and executed as-is because the email credentials and Google API key were **not uploaded to Git** for security reasons.  
